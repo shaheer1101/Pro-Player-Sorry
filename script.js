@@ -1,7 +1,6 @@
 document.addEventListener('DOMContentLoaded', () => {
     const actionBtn = document.getElementById('action-btn');
     const scene1_2_wrapper = document.getElementById('scene-1-2-wrapper');
-    const sticker = document.getElementById('main-sticker');
     const heading = document.getElementById('main-heading');
     const message = document.getElementById('main-message');
 
@@ -9,7 +8,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const tapButtons = document.querySelectorAll('.tap-btn');
     const scene3NextBtn = document.getElementById('scene3-next-btn');
     
-    // Naye aakhri scene ke variables
+    // Aakhri scene ke variables
     const scene4_wrapper = document.getElementById('scene-4-wrapper');
     const letter = document.getElementById('letter'); 
 
@@ -20,9 +19,7 @@ document.addEventListener('DOMContentLoaded', () => {
             scene1_2_wrapper.classList.add('fade-out');
 
             setTimeout(() => {
-                // Yeh doosre scene ki GIF hai. Isko 3.gif ke naam se folder mein save kar lein.
-                sticker.src = "3.gif"; 
-                
+                // GIF change karne wali line yahan se hata di gayi hai
                 heading.style.display = "none";
                 message.innerHTML = "I know I hurt you... and I've been feeling<br>bad about it.";
                 actionBtn.innerHTML = "Next &rarr;";
@@ -63,19 +60,10 @@ document.addEventListener('DOMContentLoaded', () => {
             
             scene4_wrapper.classList.remove('hidden');
             scene4_wrapper.classList.add('active');
-            
-            // Aakhri scene mein Tenor GIFs ko load karne ke liye zaroori script
-            if(!document.getElementById('tenor-script')) {
-                const script = document.createElement('script');
-                script.id = 'tenor-script';
-                script.src = "https://tenor.com/embed.js";
-                script.async = true;
-                document.body.appendChild(script);
-            }
         }, 400);
     });
 
-    // Naye scene mein letter open/close karne ka code
+    // Letter open/close karne ka code
     if(letter) {
         letter.addEventListener('click', function() {
             this.classList.toggle('open');
