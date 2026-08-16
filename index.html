@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>I'm Sorry!</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Blurred Background Shapes -->
+    <div class="floating-bg">
+        <div class="blur-shape pink-shape pos-1"></div>
+        <div class="blur-shape purple-shape pos-2"></div>
+        <div class="blur-shape pink-shape pos-3"></div>
+    </div>
+
+    <!-- Main Container -->
+    <div class="card-container" id="main-card">
+        
+        <!-- ================= SCENE 1 & 2 ================= -->
+        <div id="scene-1-2-wrapper" class="scene active">
+    <div class="sticker-wrapper">
+        <!-- 1st Sticker Link (Locally saved) -->
+        <img id="main-sticker" src="1.gif" 
+             onerror="this.src='2.gif'" alt="Sticker" class="sticker">
+    </div>
+    
+    <h1 id="main-heading" class="heading">Hey Cutiepie</h1>
+    <p id="main-message" class="message">Can we talk for a moment? There's something important I want to tell you.</p>
+    
+    <button class="continue-btn" id="action-btn">Continue 🤍</button>
+</div>
+
+        <!-- ================= SCENE 3: Tap Buttons ================= -->
+        <div id="scene-3-wrapper" class="scene hidden">
+            <h1 class="heading scene3-heading">Little things I want to tell you...</h1>
+            <p class="sub-text">Tap each one</p>
+
+            <div class="tap-buttons-container">
+                <div class="tap-btn tap-btn-1">
+                    <span class="icon">🤍</span>
+                    <span class="text hidden">I messed up... and I'm really sorry for that.</span>
+                </div>
+                <div class="tap-btn tap-btn-2">
+                    <span class="icon">🩷</span>
+                    <span class="text hidden">I promise I'll be better for you.</span>
+                </div>
+                <div class="tap-btn tap-btn-3">
+                    <span class="icon">💜</span>
+                    <span class="text hidden">Please forgive me... You mean so much to me.</span>
+                </div>
+            </div>
+
+            <button class="continue-btn footer-btn" id="scene3-next-btn">My message &rarr;</button>
+        </div>
+
+        <!-- ================= SCENE 4: From My Heart ================= -->
+        <div id="scene-4-wrapper" class="scene hidden">
+            <h1 class="heading scene4-heading">From my heart...</h1>
+            
+            <div class="grid-container">
+                <div class="grid-box tap-box">
+                    <!-- 2nd Sticker Link Provided by You -->
+                    <img src="https://media1.tenor.com/m/3h5j7W1A3GAAAAAC/cute-cat-smile.gif" class="hidden-sticker" alt="Cat Love" onerror="this.src='https://media1.tenor.com/m/8uEcw_f0YFEAAAAC/mochi-cat.gif';">
+                </div>
+                <div class="grid-box tap-box">
+                    <!-- 2nd Sticker Link Provided by You -->
+                    <img src="https://media1.tenor.com/m/3h5j7W1A3GAAAAAC/cute-cat-smile.gif" class="hidden-sticker" alt="Cat Love" onerror="this.src='https://media1.tenor.com/m/8uEcw_f0YFEAAAAC/mochi-cat.gif';">
+                </div>
+            </div>
+
+            <p class="tap-hint">&darr; Tap to see message &darr;</p>
+
+            <div class="floral-message-box" id="reveal-letter-btn">
+                <span class="floral-left">🌸</span> 
+                <h2 class="floral-heading">I'm Sorry</h2>
+                <span class="floral-right">🌸</span> 
+            </div>
+        </div>
+
+        <!-- ================= SCENE 5: The Letter ================= -->
+        <div id="scene-5-wrapper" class="scene hidden">
+            <div class="letter-wrapper">
+                <h1 class="heading letter-heading">I'm Sorry</h1>
+                <div class="letter-scroll-area">
+                    <p class="letter-text">
+                        For hurting you and making you feel upset, I'm truly sorry. I never wanted to be the reason behind your tears or your silence. You matter to me more than I always manage to show, and I hate that I let you down. I promise to grow, to listen, and to be better for you every single day. Thank you for staying, for caring, and for being you. I'm really trying... and I hope you can forgive me.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
